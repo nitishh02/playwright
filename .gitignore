@@ -13,4 +13,4 @@ allure-result/
 test-examples/
 exapmle.*
 *.log
-
+tests/test-*.spec.ts
